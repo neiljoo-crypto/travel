@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="숙소, 맛집, 뷰티, 레저까지 모아에서 쉽고 빠르게 예약하세요.">
+  <title>모아예약 | 원하는 예약을 한 번에</title>
+  <link rel="stylesheet" href="./css/home.css">
+  <script src="./js/app.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#top" aria-label="모아예약 홈"><span class="logo-mark">모</span><span>모아예약</span></a>
+    <nav class="main-nav" aria-label="예약 종류"><a class="active" href="#categories" data-nav="전체">통합검색</a><a href="#categories" data-nav="숙소">숙소</a><a href="#categories" data-nav="맛집">맛집</a><a href="#categories" data-nav="뷰티">뷰티</a><a href="#categories" data-nav="레저">레저·체험</a><a href="#categories" data-nav="공간">공간대여</a></nav>
+    <div class="header-links"><a href="#my-bookings" data-notice>예약내역</a><a class="sign-in" href="#login" data-notice>로그인</a></div>
+    <button class="mobile-menu-button" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+  </header>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="모바일 카테고리" hidden><a href="#categories" data-nav="전체">통합검색</a><a href="#categories" data-nav="숙소">숙소</a><a href="#categories" data-nav="맛집">맛집</a><a href="#categories" data-nav="뷰티">뷰티</a><a href="#categories" data-nav="레저">레저·체험</a><a href="#categories" data-nav="공간">공간대여</a><a href="#my-bookings" data-notice>예약내역 / 로그인</a></nav>
+  <main id="top">
+    <section class="hero"><div class="hero-inner">
+      <p class="hero-kicker"><span></span> 여행부터 일상까지, 예약은 모아에서</p><h1>원하는 예약을<br class="mobile-only"> 한 번에</h1><p class="hero-subtitle">숙소, 맛집, 뷰티, 레저까지 필요한 예약을 편리하게 찾아보세요.</p>
+      <div class="search-box" id="categories"><div class="search-tabs" role="tablist" aria-label="예약 카테고리"><button class="search-tab active" type="button" data-category="전체">통합검색</button><button class="search-tab" type="button" data-category="숙소">숙소</button><button class="search-tab" type="button" data-category="맛집">맛집</button><button class="search-tab" type="button" data-category="뷰티">뷰티</button><button class="search-tab" type="button" data-category="레저">레저·체험</button><button class="search-tab" type="button" data-category="공간">공간대여</button></div>
+        <form class="search-fields" id="search-form"><label class="search-cell destination-cell"><span class="search-icon">⌖</span><span><small>어디로 갈까요?</small><input id="search-input" type="search" placeholder="지역, 장소, 상품을 검색하세요" autocomplete="off"></span></label><label class="search-cell date-cell"><span class="search-icon">▦</span><span><small>이용 날짜</small><input id="date-input" type="date"></span></label><label class="search-cell people-cell"><span class="search-icon">♙</span><span><small>인원</small><select id="people-select"><option value="1">1명</option><option value="2" selected>2명</option><option value="3">3명</option><option value="4">4명</option><option value="5">5명 이상</option></select></span></label><button class="search-submit" type="submit"><span>검색</span><b>⌕</b></button></form>
+      </div>
+      <div class="popular-searches"><b>인기 검색</b><button type="button" data-keyword="제주"># 제주</button><button type="button" data-keyword="강릉"># 강릉</button><button type="button" data-keyword="브런치"># 브런치</button><button type="button" data-keyword="호캉스"># 호캉스</button></div>
+    </div><aside class="hero-side-card"><span class="side-label">MOA PICK</span><b>이번 주말,<br>어디로 떠나볼까요?</b><span>지금 인기 있는 여행지 모아보기</span><a href="#popular">추천 예약 보기 <i>→</i></a><div class="side-graphic" aria-hidden="true">✦</div></aside></section>
+    <section class="content-section quick-section"><div class="section-title"><div><p class="section-kicker">QUICK MENU</p><h2>무엇을 예약할까요?</h2></div><p>원하는 카테고리를 선택해 빠르게 찾아보세요.</p></div>
+      <div class="category-grid"><button class="category-card" type="button" data-category="숙소"><span class="category-icon stay">⌂</span><b>숙소</b><small>호텔 · 펜션 · 리조트</small></button><button class="category-card" type="button" data-category="맛집"><span class="category-icon food">♨</span><b>맛집</b><small>레스토랑 · 카페</small></button><button class="category-card" type="button" data-category="뷰티"><span class="category-icon beauty">✿</span><b>뷰티</b><small>헤어 · 네일 · 스파</small></button><button class="category-card" type="button" data-category="레저"><span class="category-icon leisure">✈</span><b>레저·체험</b><small>액티비티 · 클래스</small></button><button class="category-card" type="button" data-category="공간"><span class="category-icon space">▧</span><b>공간대여</b><small>파티룸 · 촬영 공간</small></button></div>
+    </section>
+    <section class="content-section popular-section" id="popular"><div class="section-title popular-title"><div><p class="section-kicker">POPULAR RIGHT NOW</p><h2>지금 많이 찾는 예약</h2></div><a class="view-all" href="#results">전체보기 <span>→</span></a></div>
+      <div class="filter-row" aria-label="상품 필터"><button class="filter-chip active" type="button" data-category="전체">전체</button><button class="filter-chip" type="button" data-category="숙소">숙소</button><button class="filter-chip" type="button" data-category="맛집">맛집</button><button class="filter-chip" type="button" data-category="뷰티">뷰티</button><button class="filter-chip" type="button" data-category="레저">레저·체험</button><button class="filter-chip" type="button" data-category="공간">공간대여</button></div><div class="product-grid" id="results" aria-live="polite"></div><div class="no-results" id="no-results" hidden>검색 결과가 없습니다. 다른 지역이나 키워드로 검색해 주세요.</div>
+    </section>
+    <section class="promo-band"><div class="promo-copy"><p class="section-kicker">MOA MEMBER BENEFIT</p><h2>첫 예약이라면<br>더 반가운 혜택</h2><p>회원가입하고 첫 예약 할인 혜택을 확인해 보세요.</p><a href="#join" data-notice>혜택 확인하기 <span>→</span></a></div><div class="promo-art"><span class="promo-circle circle-one"></span><span class="promo-circle circle-two"></span><div class="coupon"><small>MOA WELCOME</small><b>첫 예약<br><em>10% 할인</em></b><span>신규 회원 전용 쿠폰</span></div><span class="sparkle sparkle-one">✦</span><span class="sparkle sparkle-two">✳</span></div></section>
+    <section class="content-section trust-section"><div><span class="trust-icon">✓</span><b>간편한 예약</b><small>몇 번의 클릭으로 예약 완료</small></div><div><span class="trust-icon">₩</span><b>안심 결제</b><small>안전한 결제 시스템</small></div><div><span class="trust-icon">◷</span><b>예약 관리</b><small>예약 내역을 한곳에서</small></div><div><span class="trust-icon">☏</span><b>고객 지원</b><small>궁금한 점은 언제든 문의</small></div></section>
+  </main>
+  <footer class="footer"><a class="logo" href="#top"><span class="logo-mark">모</span><span>모아예약</span></a><div class="footer-nav"><a href="#about">서비스 소개</a><a href="#terms">이용약관</a><a href="#privacy">개인정보처리방침</a><a href="mailto:help@moa.example">고객센터</a></div><small>© 2026 MOA RESERVATION. All rights reserved.</small></footer>
+  <nav class="mobile-bottom" aria-label="빠른 메뉴"><a class="selected" href="#top"><span>⌂</span>홈</a><a href="#categories"><span>⌕</span>검색</a><a href="#my-bookings" data-notice><span>▤</span>예약내역</a><a href="#login" data-notice><span>♙</span>마이</a></nav>
+  <dialog id="notice-dialog" class="notice-dialog"><button type="button" class="notice-close" aria-label="닫기">×</button><span class="notice-check">✓</span><h2 id="notice-title">준비 중입니다</h2><p id="notice-message">회원 및 예약 기능은 서비스 연결 후 이용할 수 있습니다.</p><button type="button" class="notice-ok">확인</button></dialog>
+</body></html>
+
