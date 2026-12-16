@@ -39,7 +39,12 @@ document.querySelector('.notice-close').addEventListener('click',()=>dialog.clos
 document.querySelector('.notice-ok').addEventListener('click',()=>dialog.close());
 dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});
 document.querySelector('.mobile-menu-button').addEventListener('click',event=>{const button=event.currentTarget,menu=document.querySelector('#mobile-nav'),open=button.getAttribute('aria-expanded')!=='true';button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'메뉴 닫기':'메뉴 열기');menu.hidden=!open});
+const backToTop=document.querySelector('#back-to-top');
+function updateBackToTop(){backToTop.hidden=window.scrollY<=0}
+window.addEventListener('scroll',updateBackToTop,{passive:true});
+backToTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
 
 const date = new Date();date.setMinutes(date.getMinutes()-date.getTimezoneOffset());dateInput.min=date.toISOString().slice(0,10);
+updateBackToTop();
 render();
 
